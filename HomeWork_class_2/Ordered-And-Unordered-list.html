@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use of Ordered and Unordered list</title>
+</head>
+<body>
+    <!--In Unordered List , We can define the point type-->
+    <ul type="snake">
+        <li>Bread</li>
+        <li>Chai</li>
+        <li>Poha</li>
+        <li>Parle-G</li>
+        <li>Haldiram's</li>
+    </ul>
+<hr>
+
+<!--In Ordered list we can sugges (give) the type like :- i , I , A , a , 1 :: But by default it automatically take 1-->
+  <ol type="A">
+        <li>Bread</li>
+        <li>Chai</li>
+        <li>Poha</li>
+        <li>Parle-G</li>
+        <li>Haldiram's</li>
+    </ol>
+
+    <hr>
+      <ol type="1" start="5">
+        <li>Bread</li>
+        <li>Chai</li>
+        <li>Poha</li>
+        <li>Parle-G</li>
+        <li>Haldiram's</li>
+    </ol>
+
+    <hr>
+    <!-- Use of "reversed" -->
+      <ol type="1" start="5" reversed>
+        <li>Bread</li>
+        <li>Chai</li>
+        <li>Poha</li>
+        <li>Parle-G</li>
+        <li>Haldiram's</li>
+    </ol>
+<hr>
+<!--NEsted List-->
+
+<ul>
+    <li>
+        Vegitables
+        <ul>
+            <li>Gobhi</li>
+            <li>Aalu</li>
+            <li>Parval</li>
+            <li>Baingan</li>
+        </ul>
+    </li>
+</ul>
+
+<hr>
+<!--Use of "table tag"  , <th> :- table head , <tr> :- table row-->
+
+    <table border="1">
+        <!--Table Header-->
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <!--Table Body-->
+        <tbody>
+            <tr>
+                <td>Ramnandan</td>
+                <td>English</td>
+                <td>75</td>
+            </tr>
+
+            <tr>
+                <td>Ramnndan</td>
+                <td>Physics</td>
+                <td>89</td>
+            </tr>
+
+            <tr>
+                <td>Ramnndan</td>
+                <td>Chemistry</td>
+                <td>77</td>
+            </tr>
+
+            <tr>
+                <td>Ramnndan</td>
+                <td>Mathematics</td>
+                <td>92</td>
+            </tr>
+
+            <tr>
+                <td>Ramnndan</td>
+                <td>Hindi</td>
+                <td>70</td>
+            </tr>
+
+            <tr>
+                <td>Ramnndan</td>
+                <td>Biology</td>
+                <td>48</td>
+                
+            </tr>
+
+            <!--this is not 100% true , But from my side-->
+            <tr>
+            <td></td>
+            <td>Total</td>
+            <td>500</td>
+            </tr>
+            
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="2">Total</td> <!--colspan is used to merge two or more column ,  here we pass colspan=2 , so it merge 2 cels of the column from first |||| So like this we can also use "rowspan" and it merge two or more row -->
+                <td>500</td>
+            </tr>
+        </tfoot>
+         </table>
+         <h3>Rowspan Example</h3>
+
+        <!--ROWSPAN EXAMPLE-->
+        <table border="1">
+
+            <tr>
+                <th>Name</th>
+                <th>Day</th>
+                <th>Subject</th>
+            </tr>
+            
+            <tr>
+                <td>Aniket</td>
+                <td>Monday</td>
+                <td>HTML</td>
+            </tr>
+            <tr>
+                <td>Gaurav</td>
+                <td>Tuesday</td>
+                <td>DSA</td>
+            </tr>
+            <tr>
+                <td>Vijay Bhatt</td>
+                <td>Tuesday</td>
+                <td>Physics</td>
+            </tr>
+            <tr>
+                <td>Punit</td>
+                <td>Wednesday</td>
+                <td>JAVA</td>
+            </tr>
+
+    </table>
+</body>
+</html>

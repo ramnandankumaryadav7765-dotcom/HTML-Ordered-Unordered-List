@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 3 Notes - Links, Images & File Paths</title>
+    <style>
+        /* Same styling as previous notes - you can reuse or combine */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 { color: #667eea; border-bottom: 3px solid #667eea; padding-bottom: 10px; }
+        h2 { color: #764ba2; margin-top: 30px; }
+        .code-block {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: monospace;
+            margin: 15px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #667eea;
+            color: white;
+        }
+        .tip-box {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .summary-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Class 3: Links, Images & File Paths</h1>
+        <p><strong> HTML Masterclass</strong> | Building Interactive Websites</p>
+        <p><b>By:- Ramnandan Kumar</b></p>
+        
+        <h2>🔗 Links (Anchor Tags)</h2>
+        <div class="code-block">
+            <pre>&lt;a href="destination.html"&gt;Clickable Text&lt;/a&gt;</pre>
+        </div>
+        
+        <h3>Types of URLs</h3>
+        <ul>
+            <li><strong>Absolute URL:</strong> Full web address - <code>&lt;a href="https://google.com"&gt;Google&lt;/a&gt;</code></li>
+            <li><strong>Relative URL:</strong> Internal links - <code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></li>
+            <li><strong>Root-Relative:</strong> Starts from root - <code>&lt;a href="/index.html"&gt;Home&lt;/a&gt;</code></li>
+        </ul>
+        
+        <h3>Special Link Types</h3>
+        <div class="code-block">
+            <pre>&lt;!-- Open in new tab (always add security attributes) --&gt;
+&lt;a href="https://example.com" target="_blank" rel="noopener noreferrer"&gt;External Link&lt;/a&gt;
+
+&lt;!-- Email link --&gt;
+&lt;a href="mailto:user@example.com"&gt;Send Email&lt;/a&gt;
+
+&lt;!-- Phone link --&gt;
+&lt;a href="tel:+1234567890"&gt;Call Us&lt;/a&gt;
+
+&lt;!-- Anchor link (same page) --&gt;
+&lt;a href="#section1"&gt;Jump to Section 1&lt;/a&gt;
+
+&lt;!-- Download link --&gt;
+&lt;a href="file.pdf" download&gt;Download PDF&lt;/a&gt;</pre>
+        </div>
+        
+        <h2>🖼️ Images</h2>
+        <div class="code-block">
+            <pre>&lt;img src="image.jpg" alt="Description" width="300" height="200" loading="lazy"&gt;</pre>
+        </div>
+        
+        <h3>Image Attributes</h3>
+        <ul>
+            <li><code>src</code> - Source path (required)</li>
+            <li><code>alt</code> - Alternative text (required for accessibility)</li>
+            <li><code>width/height</code> - Dimensions in pixels</li>
+            <li><code>loading="lazy"</code> - Delays loading for performance</li>
+            <li><code>title</code> - Tooltip on hover</li>
+        </ul>
+        
+        <h3>Image Formats</h3>
+        <table>
+            <tr><th>Format</th><th>Best For</th><th>Key Feature</th></tr>
+            <tr><td>JPEG/JPG</td><td>Photographs</td><td>Small file size, no transparency</td></tr>
+            <tr><td>PNG</td><td>Logos, icons</td><td>Transparency, lossless</td></tr>
+            <tr><td>WebP</td><td>Modern web</td><td>Best compression, good quality</td></tr>
+            <tr><td>SVG</td><td>Icons, illustrations</td><td>Scalable (vector), code-based</td></tr>
+        </table>
+        
+        <h2>📁 File Paths (Critical!)</h2>
+        <div class="code-block">
+            <pre>Current File: index.html
+
+<!-- Same folder -->
+&lt;a href="about.html"&gt;About&lt;/a&gt;
+
+<!-- Subfolder -->
+&lt;a href="pages/services.html"&gt;Services&lt;/a&gt;
+
+<!-- Parent folder (go up one level) -->
+&lt;a href="../index.html"&gt;Home&lt;/a&gt;
+
+<!-- Two levels up -->
+&lt;a href="../../index.html"&gt;Home&lt;/a&gt;</pre>
+        </div>
+        
+        <div class="tip-box">
+            <strong>💡 Pro Tip:</strong> Always use forward slashes (/) in paths, even on Windows. Web servers use UNIX-style paths.
+        </div>
+        
+        <h2>📂 Project Structure Example</h2>
+        <div class="code-block">
+            <pre>my-website/
+│
+├── index.html
+├── about.html
+├── contact.html
+│
+├── pages/
+│   └── services.html
+│
+├── images/
+│   ├── logo.png
+│   ├── hero.jpg
+│   └── products/
+│       └── product1.jpg
+│
+└── css/
+    └── style.css</pre>
+        </div>
+        
+        <div class="summary-box">
+            <strong>📌 Key Takeaways:</strong>
+            <ul>
+                <li>Always use descriptive link text (avoid "click here")</li>
+                <li>Every meaningful image needs <code>alt</code> text</li>
+                <li>Use <code>target="_blank"</code> with <code>rel="noopener noreferrer"</code></li>
+                <li><code>../</code> goes up one directory level</li>
+                <li>Relative paths are essential for portable websites</li>
+                <li>Create logical folder structures for large projects</li>
+            </ul>
+        </div>
+        
+        <h2>🏠 Homework</h2>
+        <ol>
+            <li>Create a multi-page portfolio (Home, About, Projects, Contact)</li>
+            <li>Use consistent navigation on all pages</li>
+            <li>Add at least 5 images with proper alt text</li>
+            <li>Create anchor links to jump to sections</li>
+            <li>Add external links that open in new tabs</li>
+            <li>Practice file paths with nested folders</li>
+        </ol>
+    </div>
+</body>
+</html>

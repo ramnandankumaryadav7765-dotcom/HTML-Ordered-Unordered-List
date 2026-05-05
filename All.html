@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial intelligence (AI) – full article with images</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 24px;
+            background: #fcfcfc;
+            color: #1a1e2b;
+        }
+        h1, h2, h3 {
+            border-bottom: 1px solid #b3c7dc;
+            padding-bottom: 0.4rem;
+            margin-top: 2.5rem;
+            font-weight: 500;
+            color: #0a2942;
+        }
+        h1 {
+            font-size: 2.6rem;
+            border-bottom: 3px solid #1f4b7a;
+            margin-top: 1rem;
+        }
+        h2 {
+            font-size: 2rem;
+            background: linear-gradient(to right, #f0f5fb, transparent);
+            padding-left: 0.7rem;
+        }
+        h3 {
+            font-size: 1.6rem;
+            border-bottom: 1px dashed #8ba3c7;
+        }
+        p {
+            margin: 1.4rem 0;
+            text-align: justify;
+        }
+        b, strong {
+            font-weight: 600;
+            color: #003057;
+        }
+        i, em {
+            color: #2c5778;
+        }
+        ul, ol {
+            padding-left: 2rem;
+        }
+        li {
+            margin: 0.5rem 0;
+        }
+
+        /* image card styling */
+        .img-block {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 1.5rem 1.5rem 1rem 1.5rem;
+            margin: 2.5rem 0;
+            box-shadow: 0 12px 30px rgba(0,20,50,0.12);
+            border: 1px solid #dbe2ed;
+            transition: all 0.2s;
+            text-align: center;
+        }
+        .img-block img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 18px;
+            border: 1px solid #cfdbea;
+            background: #f2f6fc;
+            padding: 0.3rem;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+        }
+        .img-caption {
+            font-size: 0.9rem;
+            color: #2a4d6e;
+            margin-top: 0.8rem;
+            font-style: italic;
+            background: #f3f8ff;
+            display: inline-block;
+            padding: 0.2rem 2rem;
+            border-radius: 40px;
+            letter-spacing: 0.2px;
+        }
+
+        .infobox {
+            background: #e5ecf5;
+            padding: 0.8rem 1.8rem;
+            border-left: 6px solid #1d4e7c;
+            border-radius: 0 20px 20px 0;
+            margin: 2rem 0;
+            font-weight: 400;
+        }
+        hr {
+            border: none;
+            border-top: 2px dotted #a0b8d0;
+            margin: 3rem 0;
+        }
+        blockquote {
+            background: #f0f5fb;
+            border-left: 5px solid #5d7fa3;
+            padding: 0.8rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 30px 30px 0;
+            font-style: italic;
+        }
+        code {
+            background: #e5ecf3;
+            padding: 0.2rem 0.7rem;
+            border-radius: 10px;
+            font-size: 0.95rem;
+        }
+        .note {
+            background: #fcf2de;
+            border-radius: 30px;
+            padding: 0.5rem 1.5rem;
+            display: inline-block;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Artificial intelligence (AI)</h1>
+
+<p><b>AI</b> redirects here. For other uses, see <i>AI (disambiguation)</i> and <i>Artificial intelligence (disambiguation)</i>.</p>
+
+<div class="infobox">
+    <b>Part of a series on</b> 📘 Artificial intelligence (AI)<br>
+    Major goals · Approaches · Applications · Philosophy · History · Controversies · Glossary
+</div>
+
+<p><b>Artificial intelligence (AI)</b> is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.<sup>[1]</sup></p>
+
+<p>High‑profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go). However, many AI applications are not perceived as AI: <i>"A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore."</i><sup>[2][3]</sup></p>
+
+<p>Various subfields of AI research are centered around particular goals and the use of particular tools. The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics.<sup>[a]</sup> To reach these goals, AI researchers have adapted and integrated a wide range of techniques, including search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics.<sup>[b]</sup> AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields.<sup>[4]</sup> Some companies, such as OpenAI, Google DeepMind and Meta,<sup>[5]</sup> aim to create <b>artificial general intelligence (AGI)</b> – AI that can complete virtually any cognitive task at least as well as a human.</p>
+
+<p>Artificial intelligence was founded as an academic discipline in 1956,<sup>[6]</sup> and the field went through multiple cycles of optimism throughout its history,<sup>[7][8]</sup> followed by periods of disappointment and loss of funding, known as <b>AI winters</b>.<sup>[9][10]</sup> Funding and interest vastly increased after 2012 when graphics processing units started being used to accelerate neural networks, and deep learning outperformed previous AI techniques.<sup>[11]</sup> This growth accelerated further after 2017 with the transformer architecture.<sup>[12]</sup> In the 2020s, an ongoing period of rapid progress in advanced generative AI became known as the <b>AI boom</b>. Generative AI's ability to create and modify content has led to several unintended consequences and harms. Ethical concerns have been raised about AI's long-term effects and potential existential risks, prompting discussions about regulatory policies to ensure the safety and benefits of the technology.</p>
+
+<hr>
+
+<h2>Goals</h2>
+<p>The general problem of simulating (or creating) intelligence has been broken into subproblems. These consist of particular traits or capabilities that researchers expect an intelligent system to display. The traits described below have received the most attention and cover the scope of AI research.<sup>[a]</sup></p>
+
+<h3>Reasoning and problem-solving</h3>
+<p>Early researchers developed algorithms that imitated step-by-step reasoning that humans use when they solve puzzles or make logical deductions.<sup>[13]</sup> By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.<sup>[14]</sup></p>
+<p>Many of these algorithms are insufficient for solving large reasoning problems because they experience a <i>"combinatorial explosion"</i>: They become exponentially slower as the problems grow.<sup>[15]</sup> Even humans rarely use the step-by-step deduction that early AI research could model. They solve most of their problems using fast, intuitive judgments.<sup>[16]</sup> Accurate and efficient reasoning is an unsolved problem.</p>
+
+<h3>Knowledge representation</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Knowledge_representation_ontology_engineering.svg/800px-Knowledge_representation_ontology_engineering.svg.png" alt="Ontology diagram showing concepts and relations in knowledge representation">
+    <div class="img-caption">📌 An ontology represents knowledge as a set of concepts within a domain and the relationships between those concepts.</div>
+</div>
+
+<p><b>Knowledge representation</b> and <b>knowledge engineering</b><sup>[17]</sup> allow AI programs to answer questions intelligently and make deductions about real-world facts. Formal knowledge representations are used in content-based indexing and retrieval,<sup>[18]</sup> scene interpretation,<sup>[19]</sup> clinical decision support,<sup>[20]</sup> knowledge discovery (mining "interesting" and actionable inferences from large databases),<sup>[21]</sup> and other areas.<sup>[22]</sup></p>
+<p>A <b>knowledge base</b> is a body of knowledge represented in a form that can be used by a program. An <b>ontology</b> is the set of objects, relations, concepts, and properties used by a particular domain of knowledge.<sup>[23]</sup> Knowledge bases need to represent things such as objects, properties, categories, and relations between objects;<sup>[24]</sup> situations, events, states, and time;<sup>[25]</sup> causes and effects;<sup>[26]</sup> knowledge about knowledge;<sup>[27]</sup> default reasoning;<sup>[28]</sup> and many other aspects.</p>
+
+<h3>Planning and decision-making</h3>
+<p>An <i>"agent"</i> is any entity (artificial or not) that perceives and takes actions in the world. A rational agent has goals or preferences and takes actions to make them happen.<sup>[d][32]</sup> In automated planning, the agent has a specific goal.<sup>[33]</sup> In automated decision-making, the agent has preferences. The decision-making agent assigns a number to each situation (called the <b>"utility"</b>) that measures how much the agent prefers it. It can then choose the action with the maximum <i>expected utility</i>.<sup>[34]</sup></p>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Reinforcement_learning_diagram.svg/800px-Reinforcement_learning_diagram.svg.png" alt="Reinforcement learning loop: agent, environment, action, reward">
+    <div class="img-caption">🔄 Reinforcement learning: agent interacts with environment, takes actions, and receives rewards.</div>
+</div>
+
+<p>In classical planning, the agent knows exactly what the effect of any action will be.<sup>[35]</sup> In most real-world problems, however, the agent may not be certain about the situation (it is <i>"unknown"</i> or <i>"unobservable"</i>) and it may not know for certain what will happen after each possible action. It must choose an action by making a probabilistic guess and then reassess.<sup>[36]</sup></p>
+
+<h3>Learning</h3>
+<p><b>Machine learning</b> is the study of programs that can improve their performance on a given task automatically.<sup>[42]</sup> It has been a part of AI from the beginning.<sup>[e]</sup></p>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Supervised_vs_unsupervised_learning.svg/800px-Supervised_vs_unsupervised_learning.svg.png" alt="Supervised vs unsupervised learning: labeled and unlabeled data">
+    <div class="img-caption">📊 In supervised learning, training data is labelled; in unsupervised learning, the model finds patterns on its own.</div>
+</div>
+
+<p>There are several kinds of machine learning. <b>Unsupervised learning</b> analyzes a stream of data and finds patterns without any other guidance.<sup>[45]</sup> <b>Supervised learning</b> requires labeling the training data, and comes in two main varieties: <i>classification</i> and <i>regression</i>.<sup>[46]</sup></p>
+
+<h3>Natural language processing</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Transformer_architecture_encoder_decoder.png/800px-Transformer_architecture_encoder_decoder.png" alt="Transformer model architecture – encoder-decoder">
+    <div class="img-caption">⚙️ Transformer architecture (encoder-decoder) — basis for modern LLMs like GPT.</div>
+</div>
+
+<p><b>Natural language processing (NLP)</b> allows programs to read, write and communicate in human languages.<sup>[51]</sup> Specific problems include speech recognition, speech synthesis, machine translation, information extraction, information retrieval and question answering.<sup>[52]</sup></p>
+
+<h3>Social intelligence</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kismet_robot_at_MIT.jpg/800px-Kismet_robot_at_MIT.jpg" alt="Kismet robot head from MIT">
+    <div class="img-caption">🤖 Kismet, a robot head made in the 1990s; it can recognize and simulate emotions.</div>
+</div>
+
+<p><b>Affective computing</b> is a field that comprises systems that recognize, interpret, process, or simulate human feeling, emotion, and mood.<sup>[66]</sup> For example, some virtual assistants are programmed to speak conversationally or even to banter humorously; it makes them appear more sensitive to the emotional dynamics of human interaction, or to otherwise facilitate human–computer interaction.</p>
+
+<hr>
+
+<h2>Techniques</h2>
+
+<h3>Search and optimization</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Gradient_descent.gif/800px-Gradient_descent.gif" alt="Gradient descent animation converging to minimum">
+    <div class="img-caption">📉 Gradient descent for 3 different starting points; parameters adjust to minimize loss.</div>
+</div>
+
+<p><b>Local search</b> uses mathematical optimization to find a solution to a problem. It begins with some form of guess and refines it incrementally.<sup>[76]</sup> <b>Gradient descent</b> is a type of local search that optimizes a set of numerical parameters by incrementally adjusting them to minimize a loss function. Variants of gradient descent are commonly used to train neural networks,<sup>[77]</sup> through the <b>backpropagation</b> algorithm.</p>
+
+<h3>Probabilistic methods for uncertain reasoning</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/SimpleBayesNetwork.svg/800px-SimpleBayesNetwork.svg.png" alt="Simple Bayesian network with conditional probability tables">
+    <div class="img-caption">🔍 A simple Bayesian network, with associated conditional probability tables.</div>
+</div>
+
+<p>Many problems in AI (including reasoning, planning, learning, perception, and robotics) require the agent to operate with incomplete or uncertain information. AI researchers have devised a number of tools to solve these problems using methods from probability theory and economics.<sup>[88]</sup> <b>Bayesian networks</b><sup>[94]</sup> are a tool that can be used for reasoning, learning, planning and perception.</p>
+
+<h3>Artificial neural networks</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/800px-Colored_neural_network.svg.png" alt="Neural network with input, hidden, output layers">
+    <div class="img-caption">🧠 A neural network is an interconnected group of nodes, akin to the vast network of neurons in the human brain.</div>
+</div>
+
+<p>An <b>artificial neural network</b> is based on a collection of nodes also known as artificial neurons, which loosely model the neurons in a biological brain. It is trained to recognise patterns; once trained, it can recognise those patterns in fresh data. A network is typically called a <b>deep neural network</b> if it has at least 2 hidden layers.<sup>[106]</sup></p>
+
+<h3>Deep learning & GPT</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Deep_learning_venn_diagram.svg/800px-Deep_learning_venn_diagram.svg.png" alt="Venn diagram: AI, ML, deep learning">
+    <div class="img-caption">📦 Deep learning is a subset of machine learning, which is itself a subset of artificial intelligence.</div>
+</div>
+
+<p><b>Deep learning</b> uses several layers of neurons between the network's inputs and outputs.<sup>[111]</sup> The multiple layers can progressively extract higher-level features from the raw input. Deep learning has profoundly improved the performance of programs in many important subfields of artificial intelligence, including computer vision, speech recognition, natural language processing, image classification.<sup>[116]</sup></p>
+
+<h3>Hardware and software</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Raspberry_Pi_AI_Kit.jpg/800px-Raspberry_Pi_AI_Kit.jpg" alt="Raspberry Pi AI Kit">
+    <div class="img-caption">💾 Raspberry Pi AI Kit — example of hardware for AI prototyping.</div>
+</div>
+
+<p>In the late 2010s, <b>graphics processing units (GPUs)</b> that were increasingly designed with AI-specific enhancements and used with specialized TensorFlow software had replaced previously used central processing unit (CPUs) as the dominant means for large‑scale machine learning models' training.<sup>[130]</sup></p>
+
+<hr>
+
+<h2>Applications</h2>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Generative_AI_landscape.webp/800px-Generative_AI_landscape.webp.png" alt="Generative AI landscape collage: ChatGPT, DALL-E, Midjourney">
+    <div class="img-caption">🎨 Generative AI applications: ChatGPT, DALL‑E, Midjourney, Stable Diffusion.</div>
+</div>
+
+<h3>Generative AI</h3>
+<p><b>Generative artificial intelligence</b>, also known as generative AI or GenAI, is a subfield of artificial intelligence that uses generative models to generate text, images, videos, audio, software code or other forms of data.<sup>[168]</sup> These models learn the underlying patterns and structures of their training data, and use them to generate new data<sup>[169]</sup> in response to input, which often takes the form of natural language prompts.<sup>[170][171]</sup></p>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Vincent_van_Gogh_in_watercolour_AI.jpg/800px-Vincent_van_Gogh_in_watercolour_AI.jpg" alt="Vincent van Gogh in watercolour created by generative AI">
+    <div class="img-caption">🖼️ Vincent van Gogh in watercolour — created by generative AI software.</div>
+</div>
+
+<h3>Health and medicine</h3>
+<p><b>AlphaFold 2</b> (2021) demonstrated the ability to approximate, in hours rather than months, the 3D structure of a protein.<sup>[136]</sup> In 2023, it was reported that AI-guided drug discovery helped find a class of antibiotics capable of killing two different types of drug-resistant bacteria.<sup>[137]</sup></p>
+
+<h3>Gaming</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/AlphaGo_versus_Lee_Sedol.png/800px-AlphaGo_versus_Lee_Sedol.png" alt="AlphaGo versus Lee Sedol, board game">
+    <div class="img-caption">🏆 AlphaGo versus Lee Sedol – 2016 match that changed AI history.</div>
+</div>
+
+<p>Game playing programs have been used since the 1950s to demonstrate and test AI's most advanced techniques.<sup>[140]</sup> In March 2016, <b>AlphaGo</b> won 4 out of 5 games of Go in a match with Go champion Lee Sedol, becoming the first computer Go-playing system to beat a professional Go player without handicaps.<sup>[143]</sup></p>
+
+<hr>
+
+<h2>Ethics</h2>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/AI_ethics_street_art_Tel_Aviv.jpg/800px-AI_ethics_street_art_Tel_Aviv.jpg" alt="Street art in Tel Aviv about AI and ethics">
+    <div class="img-caption">🎭 Street art in Tel Aviv reflecting on AI ethics.</div>
+</div>
+
+<p>AI has potential benefits and potential risks.<sup>[204]</sup> As the use of AI has become widespread, several unintended consequences and risks have been identified.<sup>[206][207]</sup></p>
+
+<h3>Algorithmic bias and fairness</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bias_in_AI_training_data.svg/800px-Bias_in_AI_training_data.svg.png" alt="Illustration of bias in AI training data">
+    <div class="img-caption">⚖️ Machine learning applications can be biased if they learn from biased data.</div>
+</div>
+
+<p>Machine learning applications can be biased if they learn from biased data.<sup>[254]</sup> The field of <b>fairness</b> studies how to prevent harms from algorithmic biases.<sup>[253]</sup></p>
+
+<h3>Lack of transparency</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/XAI_Explainable_AI.jpg/800px-XAI_Explainable_AI.jpg" alt="Explainable AI concept: opening the black box">
+    <div class="img-caption">🔓 Explainable AI (XAI) aims to make black-box models understandable.</div>
+</div>
+
+<p>Many AI systems are so complex that their designers cannot explain how they reach their decisions.<sup>[272]</sup> DARPA established the <b>XAI ("Explainable Artificial Intelligence")</b> program in 2014 to try to solve these problems.<sup>[278]</sup></p>
+
+<h3>Existential risk</h3>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Stephen_Hawking.StarChild.jpg/800px-Stephen_Hawking.StarChild.jpg" alt="Stephen Hawking">
+    <div class="img-caption">🔭 Stephen Hawking warned that AI could "spell the end of the human race".</div>
+</div>
+
+<p>It has been argued AI will become so powerful that humanity may irreversibly lose control of it. This could, as physicist Stephen Hawking stated, "spell the end of the human race".<sup>[303]</sup> In 2023, many leading AI experts endorsed the joint statement that <i>"Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war"</i>.<sup>[315]</sup></p>
+
+<hr>
+
+<h2>History</h2>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Dartmouth_workshop_1956.jpg/800px-Dartmouth_workshop_1956.jpg" alt="Dartmouth workshop 1956 participants">
+    <div class="img-caption">📜 Dartmouth workshop 1956 – founding event of AI as a field.</div>
+</div>
+
+<p>The field of AI research was founded at a workshop at Dartmouth College in 1956.<sup>[s][6]</sup> The attendees became the leaders of AI research in the 1960s.<sup>[t]</sup></p>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Google_Trends_AI_2022_spike.png/800px-Google_Trends_AI_2022_spike.png" alt="Google searches for 'AI' spike in 2022">
+    <div class="img-caption">📈 The number of Google searches for the term "AI" accelerated in 2022.</div>
+</div>
+
+<p>Deep learning began to dominate industry benchmarks in 2012 and was adopted throughout the field.<sup>[11]</sup> ChatGPT, launched on 30 November 2022, became the fastest-growing consumer software application in history, gaining over 100 million users in two months.<sup>[393]</sup></p>
+
+<hr>
+
+<h2>Philosophy</h2>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Alan_Turing_Aged_16.jpg/800px-Alan_Turing_Aged_16.jpg" alt="Alan Turing">
+    <div class="img-caption">🧠 Alan Turing (1950): "Can machines think?"</div>
+</div>
+
+<p>Alan Turing wrote in 1950 <i>"I propose to consider the question 'can machines think'?"</i><sup>[401]</sup> He devised the <b>Turing test</b>, which measures the ability of a machine to simulate human conversation.<sup>[365]</sup></p>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/John_Searle_-_Chinese_room_thought_experiment.svg/800px-John_Searle_-_Chinese_room_thought_experiment.svg.png" alt="Chinese room thought experiment">
+    <div class="img-caption">📖 Searle's Chinese room argument challenges the notion that a program can have a mind.</div>
+</div>
+
+<p>Philosopher John Searle characterized <b>"strong AI"</b> as: <i>"The appropriately programmed computer with the right inputs and outputs would thereby have a mind in exactly the same sense human beings have minds."</i><sup>[432]</sup> He challenges this with his Chinese room argument.<sup>[433]</sup></p>
+
+<h3>AI welfare and rights</h3>
+<p>If there is a significant chance that a given machine can feel and suffer, then it may be entitled to certain rights or welfare protection measures, similarly to animals.<sup>[435][436]</sup> In 2017, the European Union considered granting <i>"electronic personhood"</i> to some of the most capable AI systems.<sup>[438]</sup></p>
+
+<hr>
+
+<h2>Future: Superintelligence and the singularity</h2>
+
+<div class="img-block">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Superintelligence_abstract.jpg/800px-Superintelligence_abstract.jpg" alt="Concept art: superintelligent AI">
+    <div class="img-caption">🚀 A superintelligence would possess intelligence far surpassing that of the brightest human mind.</div>
+</div>
+
+<p>A <b>superintelligence</b> is a hypothetical agent that would possess intelligence far surpassing that of the brightest and most gifted human mind.<sup>[425]</sup> If research into artificial general intelligence produced sufficiently intelligent software, it might be able to reprogram and improve itself, leading to what I. J. Good called an <i>"intelligence explosion"</i> and Vernor Vinge called a <i>"singularity"</i>.<sup>[441]</sup></p>
+
+<hr>
+
+<p style="text-align: center; color: #3f627c;">—— End of article ——</p>
+<p style="font-size: 0.85rem; background: #edf3f9; padding: 0.5rem 1.5rem; border-radius: 30px;">All images from Wikimedia Commons / public domain or CC‑licensed, used to illustrate concepts. Full references maintained as per original text.</p>
+
+</body>
+</html>

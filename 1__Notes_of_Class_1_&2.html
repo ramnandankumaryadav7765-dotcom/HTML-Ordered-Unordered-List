@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Class Notes - Classes 1 & 2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .class-section {
+            margin-bottom: 50px;
+            page-break-after: avoid;
+            break-inside: avoid;
+        }
+        
+        .class-title {
+            background: #667eea;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+        
+        .class-title-small {
+            background: #764ba2;
+            font-size: 1.4em;
+            margin-top: 30px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin: 25px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin: 20px 0 10px 0;
+        }
+        
+        h4 {
+            color: #555;
+            margin: 15px 0 8px 0;
+        }
+        
+        .code-block {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        
+        .code-block pre {
+            margin: 0;
+        }
+        
+        .note-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .warning-box {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .tip-box {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        th {
+            background: #667eea;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        .bullet-list {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+        
+        .bullet-list li {
+            margin: 8px 0;
+        }
+        
+        .summary-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .code-block {
+                background: #f4f4f4;
+                color: #333;
+                border: 1px solid #ddd;
+            }
+            .note-box, .warning-box, .tip-box {
+                break-inside: avoid;
+            }
+            .class-section {
+                break-inside: avoid;
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Complete HTML Course Notes</h1>
+            <p>HTML Masterclass | Beginner to Industry Level</p>
+            <p><strong>Classes 1 & 2</strong> | Foundation & Text Formatting</p>
+            <p><b>By:- Ramnandan Kumar</b></p>
+        </header>
+        
+        <div class="content">
+            <!-- CLASS 1 SECTION -->
+            <div class="class-section">
+                <div class="class-title">🎓 Class 1: HTML Foundations</div>
+                
+                <h2>What is HTML?</h2>
+                <p><strong>HTML</strong> = <strong>H</strong>yper<strong>T</strong>ext <strong>M</strong>arkup <strong>L</strong>anguage</p>
+                <ul class="bullet-list">
+                    <li><strong>NOT</strong> a programming language - it's a <strong>markup language</strong></li>
+                    <li>Defines the <strong>structure</strong> of web content (the skeleton of a website)</li>
+                    <li>Uses <strong>tags</strong> to mark up content: <code>&lt;h1&gt;Heading&lt;/h1&gt;</code></li>
+                    <li>Created by <strong>Tim Berners-Lee</strong> in 1993</li>
+                    <li>Current version: <strong>HTML5</strong> (living standard)</li>
+                </ul>
+                
+                <h2>Required Tools</h2>
+                <ul class="bullet-list">
+                    <li><strong>Code Editor:</strong> Visual Studio Code (VS Code) - free, industry standard</li>
+                    <li><strong>Browser:</strong> Google Chrome (with Developer Tools)</li>
+                    <li><strong>Folder Structure:</strong> Create a dedicated folder for all HTML files</li>
+                </ul>
+                
+                <h2>The Anatomy of an HTML Element</h2>
+                <div class="code-block">
+                    <pre>&lt;tagname&gt;Content goes here&lt;/tagname&gt;</pre>
+                </div>
+                <ul class="bullet-list">
+                    <li><strong>Opening Tag:</strong> <code>&lt;tagname&gt;</code> - marks the start</li>
+                    <li><strong>Content:</strong> The visible text or media</li>
+                    <li><strong>Closing Tag:</strong> <code>&lt;/tagname&gt;</code> - marks the end (forward slash is critical)</li>
+                </ul>
+                
+                <h2>The HTML Document Skeleton (Memorize This!)</h2>
+                <div class="code-block">
+                    <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;Paragraph text here.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                </div>
+                
+                <h3>Line-by-Line Explanation</h3>
+                <table>
+                    <tr>
+                        <th>Code</th>
+                        <th>Purpose</th>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;!DOCTYPE html&gt;</code></td>
+                        <td>Tells browser it's HTML5. Must be line 1. Prevents "Quirks Mode".</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;html lang="en"&gt;</code></td>
+                        <td>Root element. <code>lang="en"</code> sets language to English (accessibility/SEO).</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;head&gt;</code></td>
+                        <td>Metadata container. Nothing here appears on the page.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+                        <td>Character encoding. Supports all languages and emojis. Prevents broken symbols.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;meta name="viewport" ...&gt;</code></td>
+                        <td>Mobile responsiveness. Essential for responsive design.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;title&gt;</code></td>
+                        <td>Browser tab title. Used by Google search results.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;body&gt;</code></td>
+                        <td>Visible content container. Everything user sees goes here.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;h1&gt;</code></td>
+                        <td>Heading Level 1. Most important heading. Only ONE per page recommended.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;p&gt;</code></td>
+                        <td>Paragraph. Block-level text container with automatic margins.</td>
+                    </tr>
+                </table>
+                
+                <h2>Important Concepts</h2>
+                <h3>Nesting</h3>
+                <p>Elements placed inside other elements create parent-child relationships.</p>
+                <div class="code-block">
+                    <pre>&lt;body&gt;          &lt;!-- Parent --&gt;
+    &lt;p&gt;         &lt;!-- Child --&gt;
+        Content
+    &lt;/p&gt;
+&lt;/body&gt;</pre>
+                </div>
+                <div class="warning-box">
+                    <strong>⚠️ Critical Rule:</strong> Close tags in reverse order of opening.<br>
+                    ✅ Correct: <code>&lt;p&gt;&lt;strong&gt;Bold&lt;/strong&gt;&lt;/p&gt;</code><br>
+                    ❌ Wrong: <code>&lt;p&gt;&lt;strong&gt;Bold&lt;/p&gt;&lt;/strong&gt;</code>
+                </div>
+                
+                <h3>Indentation</h3>
+                <ul class="bullet-list">
+                    <li>Browsers ignore whitespace, but humans need it</li>
+                    <li>Use 2 or 4 spaces for nested elements</li>
+                    <li>Essential for code readability and debugging</li>
+                </ul>
+                
+                <h3>Comments</h3>
+                <div class="code-block">
+                    <pre>&lt;!-- This is a comment. Browser ignores this completely --&gt;
+&lt;p&gt;Visible content&lt;/p&gt;</pre>
+                </div>
+                
+                <div class="summary-box">
+                    <strong>📌 Class 1 Key Takeaways:</strong>
+                    <ul class="bullet-list">
+                        <li>HTML provides structure, not design</li>
+                        <li>Always start with <code>&lt;!DOCTYPE html&gt;</code></li>
+                        <li><code>&lt;head&gt;</code> is for machines, <code>&lt;body&gt;</code> is for humans</li>
+                        <li>Elements consist of opening tag, content, closing tag</li>
+                        <li>Attributes provide additional information (like <code>lang="en"</code>)</li>
+                        <li>Proper nesting and indentation = professional code</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CLASS 2 SECTION -->
+            <div class="class-section">
+                <div class="class-title">🎨 Class 2: Text Formatting & Lists</div>
+                
+                <h2>Text Formatting Elements</h2>
+                
+                <h3>Bold & Importance</h3>
+                <table>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Type</th>
+                        <th>Purpose</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;b&gt;</code></td>
+                        <td>Presentational</td>
+                        <td>Visual bold text only</td>
+                        <td><code>&lt;b&gt;Bold&lt;/b&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;strong&gt;</code></td>
+                        <td>Semantic</td>
+                        <td>Strong importance (screen readers emphasize)</td>
+                        <td><code>&lt;strong&gt;Important!&lt;/strong&gt;</code></td>
+                    </tr>
+                </table>
+                
+                <h3>Italics & Emphasis</h3>
+                <table>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Type</th>
+                        <th>Purpose</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;i&gt;</code></td>
+                        <td>Presentational</td>
+                        <td>Visual italic text only</td>
+                        <td><code>&lt;i&gt;Italic&lt;/i&gt;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;em&gt;</code></td>
+                        <td>Semantic</td>
+                        <td>Stressed emphasis</td>
+                        <td><code>&lt;em&gt;Please read&lt;/em&gt;</code></td>
+                    </tr>
+                </table>
+                
+                <h3>Other Formatting Tags</h3>
+                <div class="code-block">
+                    <pre>&lt;small&gt;Fine print, legal text&lt;/small&gt;
+&lt;mark&gt;Highlighted text&lt;/mark&gt;
+&lt;del&gt;Deleted/removed text&lt;/del&gt;
+&lt;ins&gt;Inserted/added text&lt;/ins&gt;
+H&lt;sub&gt;2&lt;/sub&gt;O        &lt;!-- Subscript --&gt;
+E = mc&lt;sup&gt;2&lt;/sup&gt;    &lt;!-- Superscript --&gt;
+&lt;br&gt;                &lt;!-- Line break (self-closing) --&gt;
+&lt;hr&gt;                &lt;!-- Horizontal rule (self-closing) --&gt;</pre>
+                </div>
+                
+                <div class="tip-box">
+                    <strong>💡 Best Practice:</strong> Use semantic tags (<code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>) by default. Use presentational tags (<code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>) only when you need purely visual formatting without semantic meaning.
+                </div>
+                
+                <h2>Lists in HTML</h2>
+                
+                <h3>Unordered List <code>&lt;ul&gt;</code></h3>
+                <p>Use when order doesn't matter. Displays with bullet points.</p>
+                <div class="code-block">
+                    <pre>&lt;ul&gt;
+    &lt;li&gt;Milk&lt;/li&gt;
+    &lt;li&gt;Eggs&lt;/li&gt;
+    &lt;li&gt;Bread&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                </div>
+                
+                <h3>Ordered List <code>&lt;ol&gt;</code></h3>
+                <p>Use when sequence matters. Displays with numbers/letters.</p>
+                <div class="code-block">
+                    <pre>&lt;ol&gt;
+    &lt;li&gt;Step 1: Boil water&lt;/li&gt;
+    &lt;li&gt;Step 2: Add tea bag&lt;/li&gt;
+    &lt;li&gt;Step 3: Steep for 3 minutes&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                </div>
+                
+                <h3>Ordered List Attributes</h3>
+                <div class="code-block">
+                    <pre>&lt;ol type="A"&gt;   &lt;!-- Uppercase letters: A, B, C --&gt;
+&lt;ol type="a"&gt;   &lt;!-- Lowercase letters: a, b, c --&gt;
+&lt;ol type="I"&gt;   &lt;!-- Roman numerals: I, II, III --&gt;
+&lt;ol type="i"&gt;   &lt;!-- Lowercase roman: i, ii, iii --&gt;
+&lt;ol start="5"&gt;  &lt;!-- Start numbering from 5 --&gt;</pre>
+                </div>
+                
+                <h3>Nested Lists</h3>
+                <p>Lists inside lists. Inner list must be inside an <code>&lt;li&gt;</code> tag.</p>
+                <div class="code-block">
+                    <pre>&lt;ul&gt;
+    &lt;li&gt;
+        Frontend Development
+        &lt;ul&gt;
+            &lt;li&gt;HTML&lt;/li&gt;
+            &lt;li&gt;CSS&lt;/li&gt;
+            &lt;li&gt;JavaScript&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;
+        Backend Development
+        &lt;ul&gt;
+            &lt;li&gt;Python&lt;/li&gt;
+            &lt;li&gt;Node.js&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;</pre>
+                </div>
+                
+                <div class="warning-box">
+                    <strong>⚠️ Common Mistake:</strong> Placing inner <code>&lt;ul&gt;</code> directly inside outer <code>&lt;ul&gt;</code>.<br>
+                    ❌ Wrong: <code>&lt;ul&gt;&lt;ul&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;&lt;/ul&gt;</code><br>
+                    ✅ Correct: <code>&lt;ul&gt;&lt;li&gt;Item&lt;ul&gt;&lt;li&gt;Subitem&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;</code>
+                </div>
+                
+                <h3>Description List <code>&lt;dl&gt;</code></h3>
+                <p>For term-definition pairs (glossaries, FAQs).</p>
+                <div class="code-block">
+                    <pre>&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+    
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+                </div>
+                <ul class="bullet-list">
+                    <li><code>&lt;dl&gt;</code> = Description List wrapper</li>
+                    <li><code>&lt;dt&gt;</code> = Definition Term (the word/concept)</li>
+                    <li><code>&lt;dd&gt;</code> = Definition Description (the explanation)</li>
+                </ul>
+                
+                <h2>Block vs Inline Elements (Critical Concept!)</h2>
+                <table>
+                    <tr>
+                        <th>Block-Level Elements</th>
+                        <th>Inline Elements</th>
+                    </tr>
+                    <tr>
+                        <td>Takes full width available</td>
+                        <td>Takes only needed width</td>
+                    </tr>
+                    <tr>
+                        <td>Starts on a new line</td>
+                        <td>Stays on same line</td>
+                    </tr>
+                    <tr>
+                        <td>Can contain inline elements</td>
+                        <td>Cannot contain block elements</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;div&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td>
+                        <td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;span&gt;</code>, <code>&lt;img&gt;</code></td>
+                    </tr>
+                </table>
+                
+                <div class="code-block">
+                    <pre>&lt;!-- Block elements stack vertically --&gt;
+&lt;p&gt;This is a block element.&lt;/p&gt;
+&lt;p&gt;This starts on a new line.&lt;/p&gt;
+
+&lt;!-- Inline elements stay horizontal --&gt;
+&lt;strong&gt;Bold&lt;/strong&gt;
+&lt;em&gt;Italic&lt;/em&gt;
+&lt;a href="#"&gt;Link&lt;/a&gt;</pre>
+                </div>
+                
+                <div class="warning-box">
+                    <strong>⚠️ Invalid HTML Alert:</strong> Never put block elements inside inline elements.<br>
+                    ❌ Wrong: <code>&lt;strong&gt;&lt;h1&gt;Heading&lt;/h1&gt;&lt;/strong&gt;</code><br>
+                    ✅ Correct: <code>&lt;h1&gt;&lt;strong&gt;Heading&lt;/strong&gt;&lt;/h1&gt;</code>
+                </div>
+                
+                <h2>Common Mistakes to Avoid</h2>
+                <ul class="bullet-list">
+                    <li><strong>Forgetting to close tags</strong> - especially <code>&lt;li&gt;</code> and <code>&lt;strong&gt;</code></li>
+                    <li><strong>Incorrect list nesting</strong> - inner lists must be inside <code>&lt;li&gt;</code></li>
+                    <li><strong>Using <code>&lt;br&gt;</code> for spacing</strong> - use separate <code>&lt;p&gt;</code> tags instead</li>
+                    <li><strong>Block elements inside inline elements</strong> - invalid HTML structure</li>
+                    <li><strong>Multiple <code>&lt;h1&gt;</code> tags</strong> - use one per page for SEO</li>
+                </ul>
+                
+                <div class="summary-box">
+                    <strong>📌 Class 2 Key Takeaways:</strong>
+                    <ul class="bullet-list">
+                        <li>Use <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> for semantic importance (not <code>&lt;b&gt;</code>/<code>&lt;i&gt;</code>)</li>
+                        <li><code>&lt;ul&gt;</code> = unordered (bullets), <code>&lt;ol&gt;</code> = ordered (numbers)</li>
+                        <li>Nested lists go inside <code>&lt;li&gt;</code> tags, not directly inside <code>&lt;ul&gt;</code>/<code>&lt;ol&gt;</code></li>
+                        <li><code>&lt;br&gt;</code> and <code>&lt;hr&gt;</code> are self-closing tags</li>
+                        <li>Block elements take full width; inline elements take only needed width</li>
+                        <li>Never put block elements inside inline elements</li>
+                        <li>Proper indentation makes nested lists readable</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- QUICK REFERENCE SECTION -->
+            <div class="class-section">
+                <div class="class-title class-title-small">📖 Quick Reference Card</div>
+                
+                <h2>HTML Skeleton Template</h2>
+                <div class="code-block">
+                    <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Your Title Here&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;Your content here.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                </div>
+                
+                <h2>Most Common Tags (Classes 1-2)</h2>
+                <table>
+                    <tr>
+                        <th>Tag</th>
+                        <th>Purpose</th>
+                    </tr>
+                    <tr><td><code>&lt;h1&gt; to &lt;h6&gt;</code></td><td>Headings (h1 most important)</td></tr>
+                    <tr><td><code>&lt;p&gt;</code></td><td>Paragraph</td></tr>
+                    <tr><td><code>&lt;strong&gt;</code></td><td>Strong importance (bold)</td></tr>
+                    <tr><td><code>&lt;em&gt;</code></td><td>Emphasis (italic)</td></tr>
+                    <tr><td><code>&lt;ul&gt;</code></td><td>Unordered list</td></tr>
+                    <tr><td><code>&lt;ol&gt;</code></td><td>Ordered list</td></tr>
+                    <tr><td><code>&lt;li&gt;</code></td><td>List item</td></tr>
+                    <tr><td><code>&lt;dl&gt;</code></td><td>Description list</td></tr>
+                    <tr><td><code>&lt;br&gt;</code></td><td>Line break</td></tr>
+                    <tr><td><code>&lt;hr&gt;</code></td><td>Horizontal rule</td></tr>
+                    <tr><td><code>&lt;!-- --&gt;</code></td><td>Comment</td></tr>
+                </table>
+                
+                <h2>Homework Assignments</h2>
+                <div class="note-box">
+                    <strong>Class 1 Homework:</strong>
+                    <ol class="bullet-list">
+                        <li>Install VS Code and Chrome</li>
+                        <li>Type skeleton code manually (no copy-paste)</li>
+                        <li>Change title to your name</li>
+                        <li>Add second heading (<code>&lt;h2&gt;</code>) and second paragraph</li>
+                        <li>Add HTML comment "Homework completed"</li>
+                    </ol>
+                </div>
+                
+                <div class="note-box">
+                    <strong>Class 2 Homework:</strong>
+                    <ol class="bullet-list">
+                        <li>Create "Recipe Page" (<code>recipe.html</code>) with ingredients (ul) and steps (ol)</li>
+                        <li>Create "Course Outline" (<code>course-outline.html</code>) with nested lists</li>
+                        <li>Use at least 3 formatting tags in recipe page</li>
+                        <li>Practice typing skeleton from memory (under 2 minutes)</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <!-- REVISION BULLET POINTS -->
+            <div class="class-section">
+                <div class="class-title class-title-small">⭐ Revision Bullet Points (Exam-Ready)</div>
+                
+                <div class="summary-box">
+                    <strong>🔴 MUST MEMORIZE:</strong>
+                    <ul class="bullet-list">
+                        <li><code>&lt;!DOCTYPE html&gt;</code> must be first line of every HTML file</li>
+                        <li><code>&lt;meta charset="UTF-8"&gt;</code> prevents broken characters</li>
+                        <li><code>&lt;meta name="viewport"&gt;</code> is essential for mobile responsiveness</li>
+                        <li><code>&lt;title&gt;</code> appears on browser tab; <code>&lt;h1&gt;</code> appears on page</li>
+                        <li>Block elements take full width; inline elements take only needed width</li>
+                        <li>Close tags in reverse order of opening</li>
+                        <li>Use semantic tags (<code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>) over presentational ones</li>
+                        <li>Nested lists must be inside <code>&lt;li&gt;</code> tags</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-box">
+                    <strong>🟢 PRO TIPS:</strong>
+                    <ul class="bullet-list">
+                        <li>Use VS Code with "Prettier" extension for automatic formatting</li>
+                        <li>Press "!" + Tab in VS Code to generate HTML5 skeleton</li>
+                        <li>Always validate your HTML at <strong>validator.w3.org</strong></li>
+                        <li>Use Chrome DevTools (F12) to inspect and debug</li>
+                        <li>Type code manually - muscle memory is crucial for learning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>📚 Ramnandan Code's HTML Masterclass | Complete Notes for Classes 1 & 2</p>
+            <p>© 2026 | Next Class: Links, Images, and File Paths</p>
+            <p>Keep coding! Every line you write builds your expertise.</p>
+        </footer>
+    </div>
+</body>
+</html>
